@@ -1,0 +1,36 @@
+{
+  "name": "red-contrib-playground",
+  "version": "1.0.0",
+  "description": "test nodes",
+  "main": "node.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "node-red": {
+    "nodes": {
+      "playground": "node.js"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hamdan504/node-red-contrib-playground.git"
+  },
+  "keywords": [
+    "node-red",
+    "node-red-nodes",
+    "iot-node-red",
+    "tp1-iot",
+    "creating",
+    "nodes",
+    "testing",
+    "nodes",
+    "publishing",
+    "nodes"
+  ],
+  "author": "Ahmed",
+  "license": "Apache-2.0",
+  "bugs": {
+    "url": "https://github.com/hamdan504/node-red-contrib-playground/issues"
+  },
+  "homepage": "https://github.com/hamdan504/node-red-contrib-playground#readme"
+}
